@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-03T21:48:22Z",
-  "total": 262,
+  "last_updated": "2026-12-04T11:16:03Z",
+  "total": 260,
   "by_source": {
     "AI & Digital Health": 5,
-    "NIH (Global Health)": 54,
+    "NIH (Global Health)": 53,
     "Wellcome Leap": 54,
     "ARPA-H": 45,
     "PCORI": 25,
     "NSF": 16,
-    "Grants.gov": 51,
+    "Grants.gov": 50,
     "WHO": 2,
     "Gates Foundation (Grand Challenges)": 10
   },
@@ -204,6 +204,16 @@
       "description": ""
     },
     {
+      "id": "363222",
+      "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "03/05/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363222",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
       "id": "362576",
       "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
       "agency": "NIH/Fogarty International Center",
@@ -310,16 +320,6 @@
       "deadline": "01/07/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364301",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "364298",
-      "title": "Facilitating Behavior Change Training for Trainers",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "01/19/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364298",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -590,16 +590,6 @@
       "deadline": "",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/360660",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "356723",
-      "title": "Emerging Global Leader Award (K43 Independent Clinical Trial Not Allowed)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "12/03/2026",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/356723",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -2470,16 +2460,6 @@
       "deadline": "01/22/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/363692",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "363679",
-      "title": "Translational Research in Maternal and Pediatric Pharmacology and Therapeutics",
-      "agency": "HHS-NIH11",
-      "deadline": "",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363679",
       "source": "Grants.gov",
       "description": ""
     },
