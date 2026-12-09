@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-08T07:52:18Z",
-  "total": 274,
+  "last_updated": "2026-12-09T07:07:51Z",
+  "total": 275,
   "by_source": {
     "AI & Digital Health": 5,
-    "NIH (Global Health)": 60,
-    "Wellcome Leap": 54,
+    "NIH (Global Health)": 62,
+    "Wellcome Leap": 56,
     "ARPA-H": 52,
     "PCORI": 25,
-    "NSF": 9,
+    "NSF": 6,
     "Grants.gov": 57,
     "WHO": 2,
     "Gates Foundation (Grand Challenges)": 10
@@ -62,6 +62,16 @@
       "url": "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/",
       "source": "AI & Digital Health",
       "description": "Potentially applicable public health research must be relevant to \" data processing and analytics, operational research and route optimization, statistical methods, graph analytics, graph neural networks, or visual analytics\"; Supported research must incorporate pretrained models from ai.nvidia.com and/or make extensive use of NVIDIA software distributions."
+    },
+    {
+      "id": "361831",
+      "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "03/08/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361831",
+      "source": "NIH (Global Health)",
+      "description": ""
     },
     {
       "id": "361205",
@@ -174,22 +184,42 @@
       "description": ""
     },
     {
+      "id": "358821",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/10/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/358821",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "358826",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/10/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/358826",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "358827",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/10/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/358827",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
       "id": "364241",
       "title": "Fiscal Year (FY) 2027 AmeriCorps State and National Native Nations Grants",
       "agency": "NIH/Fogarty International Center",
       "deadline": "04/09/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364241",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "364343",
-      "title": "Annual Program Statement (APS) for Fiscal Year 2027",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "01/08/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364343",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -264,6 +294,16 @@
       "description": ""
     },
     {
+      "id": "364343",
+      "title": "Annual Program Statement (APS) for Fiscal Year 2027",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "01/08/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364343",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
       "id": "361369",
       "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
       "agency": "NIH/Fogarty International Center",
@@ -274,12 +314,12 @@
       "description": ""
     },
     {
-      "id": "362278",
-      "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
+      "id": "364347",
+      "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
       "agency": "NIH/Fogarty International Center",
-      "deadline": "01/25/2028",
+      "deadline": "02/01/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/362278",
+      "url": "https://www.grants.gov/search-results-detail/364347",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -294,32 +334,12 @@
       "description": ""
     },
     {
-      "id": "361394",
-      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "09/25/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361394",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
       "id": "360646",
       "title": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)",
       "agency": "NIH/Fogarty International Center",
       "deadline": "01/25/2030",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/360646",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "364347",
-      "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/01/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364347",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -664,6 +684,26 @@
       "description": ""
     },
     {
+      "id": "wleap-40063",
+      "title": "Wellcome Leap Launches $40 Million Quantum Computing Program",
+      "agency": "Wellcome Leap",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://wellcomeleap.org/news/q4bio2_announcement/",
+      "source": "Wellcome Leap",
+      "description": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs Second Quantum for Bio program includes quantum computing partners from IBM, Quantinuum, and QuEra Computing and pharmaceutical experts from AstraZeneca and Novartis to tackle a longstanding challenge in the design of new medicines. Dec 8, 2026 Share this work San Diego, CA \u2013 December 8, 2026"
+    },
+    {
+      "id": "wleap-39986",
+      "title": "Q4Bio 2.0",
+      "agency": "Wellcome Leap",
+      "deadline": "2027-01-14",
+      "award_ceiling": "",
+      "url": "https://wellcomeleap.org/programs/q4bio-2/",
+      "source": "Wellcome Leap",
+      "description": "NEW $40M PROGRAM With quantum computer support from IBM, Quantinuum, and QuEra Computing and pharmaceutical expertise from AstraZeneca and Novartis HARDWARE PARTNERS IBM \u2022 Quantinuum \u2022 QuEra Computing PHARMA PARTNERS AstraZeneca \u2022 Novartis ABSTRACT PORTAL WILL OPEN 8 January 2027 AT 8:00AM ET. Apply Now Download the full program announcement here . The development of new drugs is a 10\u201315 year proc"
+    },
+    {
       "id": "wleap-39942",
       "title": "Parker Moss Bio",
       "agency": "Wellcome Leap",
@@ -891,7 +931,7 @@
       "award_ceiling": "",
       "url": "https://wellcomeleap.org/",
       "source": "Wellcome Leap",
-      "description": ".elementor-39613 .elementor-element.elementor-element-abbac8d{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--pad"
+      "description": ".elementor-40024 .elementor-element.elementor-element-6cd98060{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--pa"
     },
     {
       "id": "wleap-33377",
@@ -1974,16 +2014,6 @@
       "description": ""
     },
     {
-      "id": "364339",
-      "title": "Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)",
-      "agency": "National Science Foundation",
-      "deadline": "",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364339",
-      "source": "NSF",
-      "description": ""
-    },
-    {
       "id": "364351",
       "title": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants",
       "agency": "National Science Foundation",
@@ -2014,32 +2044,22 @@
       "description": ""
     },
     {
-      "id": "358821",
-      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
+      "id": "362278",
+      "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
       "agency": "National Science Foundation",
-      "deadline": "02/10/2027",
+      "deadline": "01/25/2028",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/358821",
+      "url": "https://www.grants.gov/search-results-detail/362278",
       "source": "NSF",
       "description": ""
     },
     {
-      "id": "358827",
-      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+      "id": "361394",
+      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
       "agency": "National Science Foundation",
-      "deadline": "02/10/2027",
+      "deadline": "09/25/2029",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/358827",
-      "source": "NSF",
-      "description": ""
-    },
-    {
-      "id": "358826",
-      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
-      "agency": "National Science Foundation",
-      "deadline": "02/10/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/358826",
+      "url": "https://www.grants.gov/search-results-detail/361394",
       "source": "NSF",
       "description": ""
     },
@@ -2054,52 +2074,12 @@
       "description": ""
     },
     {
-      "id": "361606",
-      "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
-      "agency": "National Science Foundation",
-      "deadline": "01/25/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361606",
-      "source": "NSF",
-      "description": ""
-    },
-    {
       "id": "364352",
       "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program",
       "agency": "USDOJ-OJP-OJJDP",
       "deadline": "12/16/2026",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364352",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "364348",
-      "title": "OJJDP FY 2026 Invited to Apply - Regional Children&rsquo;s Advocacy Centers Program",
-      "agency": "USDOJ-OJP-OJJDP",
-      "deadline": "12/15/2026",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364348",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "361426",
-      "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
-      "agency": "HHS-NIH11",
-      "deadline": "09/25/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361426",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "361370",
-      "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
-      "agency": "HHS-NIH11",
-      "deadline": "10/01/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361370",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2464,6 +2444,36 @@
       "description": ""
     },
     {
+      "id": "361426",
+      "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
+      "agency": "HHS-NIH11",
+      "deadline": "09/25/2029",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361426",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "361370",
+      "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
+      "agency": "HHS-NIH11",
+      "deadline": "10/01/2029",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361370",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "361606",
+      "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
+      "agency": "HHS-NIH11",
+      "deadline": "01/25/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361606",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
       "id": "364231",
       "title": "Cooperative Agreement for affiliated Partner with Gulf Coast Cooperative Ecosystem Studies Unit",
       "agency": "DOI-USGS1",
@@ -2624,12 +2634,12 @@
       "description": ""
     },
     {
-      "id": "363713",
-      "title": "Innovative Research to Improve Native Hawaiian and Pacific Islander (NHPI) Health Outcomes (R34 - Clinical Trial Optional)",
-      "agency": "HHS-NIH11",
-      "deadline": "",
+      "id": "364348",
+      "title": "OJJDP FY 2026 Invited to Apply - Regional Children&rsquo;s Advocacy Centers Program",
+      "agency": "USDOJ-OJP-OJJDP",
+      "deadline": "12/15/2026",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363713",
+      "url": "https://www.grants.gov/search-results-detail/364348",
       "source": "Grants.gov",
       "description": ""
     },
