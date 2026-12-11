@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-10T10:48:09Z",
-  "total": 275,
+  "last_updated": "2026-12-11T11:46:32Z",
+  "total": 288,
   "by_source": {
     "AI & Digital Health": 5,
     "NIH (Global Health)": 60,
     "Wellcome Leap": 56,
-    "ARPA-H": 52,
+    "ARPA-H": 53,
     "PCORI": 25,
-    "NSF": 8,
-    "Grants.gov": 57,
+    "NSF": 19,
+    "Grants.gov": 58,
     "WHO": 2,
     "Gates Foundation (Grand Challenges)": 10
   },
@@ -62,6 +62,106 @@
       "url": "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/",
       "source": "AI & Digital Health",
       "description": "Potentially applicable public health research must be relevant to \" data processing and analytics, operational research and route optimization, statistical methods, graph analytics, graph neural networks, or visual analytics\"; Supported research must incorporate pretrained models from ai.nvidia.com and/or make extensive use of NVIDIA software distributions."
+    },
+    {
+      "id": "361284",
+      "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/19/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361284",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "361282",
+      "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/19/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361282",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "361281",
+      "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/19/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361281",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "360546",
+      "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/11/2028",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/360546",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364364",
+      "title": "NEA Research Grants in the Arts, FY 2028",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "03/29/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364364",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "363972",
+      "title": "Field Initiated Projects Program (Research)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/08/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363972",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "363971",
+      "title": "Field Initiated Projects Program (Development)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/08/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363971",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "363159",
+      "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "01/25/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363159",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "363160",
+      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/08/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363160",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "363275",
+      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/08/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363275",
+      "source": "NIH (Global Health)",
+      "description": ""
     },
     {
       "id": "363421",
@@ -214,42 +314,12 @@
       "description": ""
     },
     {
-      "id": "363052",
-      "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "05/30/2030",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363052",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "360385",
-      "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "09/28/2028",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/360385",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
       "id": "362957",
       "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)",
       "agency": "NIH/Fogarty International Center",
       "deadline": "06/17/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/362957",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "363861",
-      "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/03/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363861",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -264,52 +334,12 @@
       "description": ""
     },
     {
-      "id": "361522",
-      "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "11/07/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361522",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "362108",
-      "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "11/09/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/362108",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
       "id": "361448",
       "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
       "agency": "NIH/Fogarty International Center",
       "deadline": "06/26/2029",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/361448",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "364345",
-      "title": "Recovery and Recycling of Critical Minerals from Waste Materials",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/03/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364345",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "364346",
-      "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/03/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364346",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -440,36 +470,6 @@
       "deadline": "02/02/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364330",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "362577",
-      "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "09/05/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/362577",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "363419",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "12/30/2026",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363419",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "363420",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "12/30/2026",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363420",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -1294,6 +1294,16 @@
       "description": "AIR What if we could perform life-saving interventions autonomously? Autonomous Interventions and Robotics Ileana Hancu, Ph.D."
     },
     {
+      "id": "arpa-h-537206a46f",
+      "title": "AIxCCWhat if artificial intelligence could be used to safeguard open-source code?AI Cyber ChallengeAndrew Carney, M.S.",
+      "agency": "ARPA-H",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://arpa-h.gov/explore-funding/programs/aixcc",
+      "source": "ARPA-H",
+      "description": "AIxCC What if artificial intelligence could be used to safeguard open-source code? AI Cyber Challenge Andrew Carney, M.S."
+    },
+    {
       "id": "arpa-h-32c7f0dda8",
       "title": "APECxWhat if we could\u202feliminate\u202fviruses as current and future health threats?Antigens Predicted for Broad Viral Efficacy through Computational ExperimentationShannon Greene, Ph.D.",
       "agency": "ARPA-H",
@@ -1994,6 +2004,56 @@
       "description": ""
     },
     {
+      "id": "364367",
+      "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
+      "agency": "National Science Foundation",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364367",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "364366",
+      "title": "Consortium for Advancing Healthy Aging Interventions",
+      "agency": "National Science Foundation",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364366",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "364370",
+      "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
+      "agency": "National Science Foundation",
+      "deadline": "12/14/2026",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364370",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "364368",
+      "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
+      "agency": "National Science Foundation",
+      "deadline": "12/14/2026",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364368",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "364369",
+      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
+      "agency": "National Science Foundation",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364369",
+      "source": "NSF",
+      "description": ""
+    },
+    {
       "id": "364361",
       "title": "21st Century Conservation Service Corps &ndash; National Youth and Veteran Cooperative Agreements",
       "agency": "National Science Foundation",
@@ -2034,12 +2094,82 @@
       "description": ""
     },
     {
-      "id": "364351",
-      "title": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants",
+      "id": "364365",
+      "title": "NEA Research Labs, FY 2028",
       "agency": "National Science Foundation",
-      "deadline": "03/13/2027",
+      "deadline": "03/29/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364351",
+      "url": "https://www.grants.gov/search-results-detail/364365",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "363052",
+      "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
+      "agency": "National Science Foundation",
+      "deadline": "05/30/2030",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363052",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "360385",
+      "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+      "agency": "National Science Foundation",
+      "deadline": "09/28/2028",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/360385",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "364346",
+      "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+      "agency": "National Science Foundation",
+      "deadline": "02/03/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364346",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "363861",
+      "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+      "agency": "National Science Foundation",
+      "deadline": "02/03/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363861",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "361522",
+      "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
+      "agency": "National Science Foundation",
+      "deadline": "11/07/2029",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361522",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "362108",
+      "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+      "agency": "National Science Foundation",
+      "deadline": "11/09/2029",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/362108",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "364345",
+      "title": "Recovery and Recycling of Critical Minerals from Waste Materials",
+      "agency": "National Science Foundation",
+      "deadline": "02/03/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364345",
       "source": "NSF",
       "description": ""
     },
@@ -2064,32 +2194,22 @@
       "description": ""
     },
     {
-      "id": "362101",
-      "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
-      "agency": "National Science Foundation",
-      "deadline": "03/16/2030",
+      "id": "364371",
+      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)",
+      "agency": "HHS-NIH11",
+      "deadline": "",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/362101",
-      "source": "NSF",
-      "description": ""
-    },
-    {
-      "id": "364352",
-      "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program",
-      "agency": "USDOJ-OJP-OJJDP",
-      "deadline": "12/16/2026",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364352",
+      "url": "https://www.grants.gov/search-results-detail/364371",
       "source": "Grants.gov",
       "description": ""
     },
     {
-      "id": "364348",
-      "title": "OJJDP FY 2026 Invited to Apply - Regional Children&rsquo;s Advocacy Centers Program",
-      "agency": "USDOJ-OJP-OJJDP",
-      "deadline": "12/15/2026",
+      "id": "364363",
+      "title": "NEA Grants for Arts Projects 1, FY 2028",
+      "agency": "NEA",
+      "deadline": "02/11/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364348",
+      "url": "https://www.grants.gov/search-results-detail/364363",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2100,16 +2220,6 @@
       "deadline": "01/15/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364358",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "361369",
-      "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
-      "agency": "HHS-NIH11",
-      "deadline": "10/01/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361369",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2260,16 +2370,6 @@
       "deadline": "09/30/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364147",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "364130",
-      "title": "FY 2027 - 2029 Broad Agency Announcement (BAA), Oceanic and Atmospheric Research (OAR)",
-      "agency": "DOC-DOCNOAAERA",
-      "deadline": "09/30/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364130",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2434,6 +2534,26 @@
       "description": ""
     },
     {
+      "id": "364351",
+      "title": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants",
+      "agency": "DOI-FWS",
+      "deadline": "03/13/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364351",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "361369",
+      "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
+      "agency": "HHS-NIH11",
+      "deadline": "10/01/2029",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361369",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
       "id": "364338",
       "title": "Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)",
       "agency": "HHS-NIH11",
@@ -2450,16 +2570,6 @@
       "deadline": "",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364337",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "361426",
-      "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
-      "agency": "HHS-NIH11",
-      "deadline": "09/25/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361426",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2624,22 +2734,42 @@
       "description": ""
     },
     {
-      "id": "363729",
-      "title": "SEFSC Bluefin Tuna Research Program",
-      "agency": "DOC-DOCNOAAERA",
-      "deadline": "12/31/2026",
+      "id": "364348",
+      "title": "OJJDP FY 2026 Invited to Apply - Regional Children&rsquo;s Advocacy Centers Program",
+      "agency": "USDOJ-OJP-OJJDP",
+      "deadline": "12/15/2026",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363729",
+      "url": "https://www.grants.gov/search-results-detail/364348",
       "source": "Grants.gov",
       "description": ""
     },
     {
-      "id": "364299",
+      "id": "362101",
+      "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
+      "agency": "HHS-NIH11",
+      "deadline": "03/16/2030",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/362101",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "363419",
       "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
       "agency": "HHS-HRSA",
       "deadline": "12/30/2026",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364299",
+      "url": "https://www.grants.gov/search-results-detail/363419",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "363420",
+      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+      "agency": "HHS-HRSA",
+      "deadline": "12/30/2026",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363420",
       "source": "Grants.gov",
       "description": ""
     },
