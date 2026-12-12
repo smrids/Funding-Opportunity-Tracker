@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-11T11:46:32Z",
-  "total": 288,
+  "last_updated": "2026-12-12T11:58:23Z",
+  "total": 291,
   "by_source": {
     "AI & Digital Health": 5,
-    "NIH (Global Health)": 60,
+    "NIH (Global Health)": 58,
     "Wellcome Leap": 56,
     "ARPA-H": 53,
     "PCORI": 25,
-    "NSF": 19,
+    "NSF": 24,
     "Grants.gov": 58,
     "WHO": 2,
     "Gates Foundation (Grand Challenges)": 10
@@ -64,16 +64,6 @@
       "description": "Potentially applicable public health research must be relevant to \" data processing and analytics, operational research and route optimization, statistical methods, graph analytics, graph neural networks, or visual analytics\"; Supported research must incorporate pretrained models from ai.nvidia.com and/or make extensive use of NVIDIA software distributions."
     },
     {
-      "id": "361284",
-      "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/19/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361284",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
       "id": "361282",
       "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
       "agency": "NIH/Fogarty International Center",
@@ -90,6 +80,136 @@
       "deadline": "02/19/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/361281",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364377",
+      "title": "Preventive Health and Health Services Block Grant - 2027",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364377",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364390",
+      "title": "Pediatric Pulmonary Centers (PPC) Program",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364390",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364387",
+      "title": "National Coordinating Center for Regional Excellence for Access to Comprehensive Care for Hemophilia (NCC REACH)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364387",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364386",
+      "title": "Tribal Healthy Start Initiative",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364386",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "361284",
+      "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/19/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361284",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "362950",
+      "title": "Childhood Asthma in Urban Settings Clinical Research Network (UM1 Clinical Trial Required)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "05/28/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/362950",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "363217",
+      "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "01/29/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363217",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364380",
+      "title": "WATER RESOURCES RESEARCH ACT PROGRAM NATIONAL COMPETITIVE GRANTS (PER &ndash; AND POLYFLUOROALKYL SUBSTANCES (PFAS))",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/03/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364380",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "360582",
+      "title": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "06/01/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/360582",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364383",
+      "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/12/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364383",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364385",
+      "title": "Autism CARES Act National Interdisciplinary Training Resource Center",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364385",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364378",
+      "title": "Chesapeake Bay Program 2027/28 Submerged Aquatic Vegetation Aerial Survey",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/05/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364378",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "362731",
+      "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/16/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/362731",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -174,16 +294,6 @@
       "description": ""
     },
     {
-      "id": "363777",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "01/08/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363777",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
       "id": "364360",
       "title": "FY 2027 Sports Visitor Program",
       "agency": "NIH/Fogarty International Center",
@@ -194,12 +304,12 @@
       "description": ""
     },
     {
-      "id": "361831",
-      "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
+      "id": "363777",
+      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
       "agency": "NIH/Fogarty International Center",
-      "deadline": "03/08/2027",
+      "deadline": "01/08/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361831",
+      "url": "https://www.grants.gov/search-results-detail/363777",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -214,92 +324,12 @@
       "description": ""
     },
     {
-      "id": "360621",
-      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "03/05/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/360621",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
       "id": "361452",
       "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)",
       "agency": "NIH/Fogarty International Center",
       "deadline": "02/19/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/361452",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "361451",
-      "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "10/21/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361451",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "358821",
-      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/10/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/358821",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "358826",
-      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/10/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/358826",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "358827",
-      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/10/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/358827",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "361205",
-      "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "10/13/2028",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361205",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "362313",
-      "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/09/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/362313",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "359073",
-      "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "10/15/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/359073",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -344,22 +374,22 @@
       "description": ""
     },
     {
-      "id": "364344",
-      "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/03/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364344",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
       "id": "364343",
       "title": "Annual Program Statement (APS) for Fiscal Year 2027",
       "agency": "NIH/Fogarty International Center",
       "deadline": "01/08/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364343",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364344",
+      "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/03/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364344",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -420,56 +450,6 @@
       "deadline": "05/25/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/362575",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "364308",
-      "title": "Port of Colombo Digitalization Project",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/01/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364308",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "364340",
-      "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "01/07/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364340",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "363222",
-      "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "03/05/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363222",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "362576",
-      "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "09/05/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/362576",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "364330",
-      "title": "Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/02/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364330",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -2044,12 +2024,52 @@
       "description": ""
     },
     {
+      "id": "364391",
+      "title": "Autism Secondary Data Analysis Research (Autism SDAR)",
+      "agency": "National Science Foundation",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364391",
+      "source": "NSF",
+      "description": ""
+    },
+    {
       "id": "364369",
       "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
       "agency": "National Science Foundation",
       "deadline": "",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364369",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "364375",
+      "title": "OJP FY 2026 Special Attorneys Program Round 13",
+      "agency": "National Science Foundation",
+      "deadline": "01/06/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364375",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "364376",
+      "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program",
+      "agency": "National Science Foundation",
+      "deadline": "02/09/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364376",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "364365",
+      "title": "NEA Research Labs, FY 2028",
+      "agency": "National Science Foundation",
+      "deadline": "03/29/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364365",
       "source": "NSF",
       "description": ""
     },
@@ -2064,42 +2084,62 @@
       "description": ""
     },
     {
-      "id": "364359",
-      "title": "Advancing Gold Standard Science Notice of Funding Opportunity",
+      "id": "360621",
+      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)",
       "agency": "National Science Foundation",
-      "deadline": "",
+      "deadline": "03/05/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364359",
+      "url": "https://www.grants.gov/search-results-detail/360621",
       "source": "NSF",
       "description": ""
     },
     {
-      "id": "364349",
-      "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)",
+      "id": "358821",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
       "agency": "National Science Foundation",
-      "deadline": "",
+      "deadline": "02/10/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364349",
+      "url": "https://www.grants.gov/search-results-detail/358821",
       "source": "NSF",
       "description": ""
     },
     {
-      "id": "364350",
-      "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)",
+      "id": "358826",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
       "agency": "National Science Foundation",
-      "deadline": "",
+      "deadline": "02/10/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364350",
+      "url": "https://www.grants.gov/search-results-detail/358826",
       "source": "NSF",
       "description": ""
     },
     {
-      "id": "364365",
-      "title": "NEA Research Labs, FY 2028",
+      "id": "358827",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
       "agency": "National Science Foundation",
-      "deadline": "03/29/2027",
+      "deadline": "02/10/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364365",
+      "url": "https://www.grants.gov/search-results-detail/358827",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "361205",
+      "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
+      "agency": "National Science Foundation",
+      "deadline": "10/13/2028",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361205",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "359073",
+      "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
+      "agency": "National Science Foundation",
+      "deadline": "10/15/2029",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/359073",
       "source": "NSF",
       "description": ""
     },
@@ -2184,22 +2224,52 @@
       "description": ""
     },
     {
-      "id": "361394",
-      "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
-      "agency": "National Science Foundation",
-      "deadline": "09/25/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361394",
-      "source": "NSF",
-      "description": ""
-    },
-    {
       "id": "364371",
       "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)",
       "agency": "HHS-NIH11",
       "deadline": "",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364371",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "361831",
+      "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
+      "agency": "HHS-NIH11",
+      "deadline": "03/08/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361831",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "364392",
+      "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
+      "agency": "HHS-HRSA",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364392",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "364389",
+      "title": "Healthy Start Supplement: Maternal Hypertension Care Coordination Program",
+      "agency": "HHS-HRSA",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364389",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "364388",
+      "title": "Supporting Healthy Start Performance Project: Tribal Technical Assistance Supplement",
+      "agency": "HHS-HRSA",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364388",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2214,12 +2284,52 @@
       "description": ""
     },
     {
-      "id": "364358",
-      "title": "OJJDP FY 2024 &amp; FY 2025 Invited to Apply - Prison Rape Elimination Act (PREA) Reallocation Program",
-      "agency": "USDOJ-OJP-OJJDP",
-      "deadline": "01/15/2027",
+      "id": "361451",
+      "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
+      "agency": "HHS-NIH11",
+      "deadline": "10/21/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364358",
+      "url": "https://www.grants.gov/search-results-detail/361451",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "362313",
+      "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
+      "agency": "HHS-NIH11",
+      "deadline": "02/09/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/362313",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "364308",
+      "title": "Port of Colombo Digitalization Project",
+      "agency": "DOS-SA",
+      "deadline": "02/01/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364308",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "364340",
+      "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
+      "agency": "DOT-NHTSA",
+      "deadline": "01/07/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364340",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "362576",
+      "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
+      "agency": "HHS-NIH11",
+      "deadline": "09/05/2029",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/362576",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2364,12 +2474,12 @@
       "description": ""
     },
     {
-      "id": "364147",
-      "title": "U.S. Jordan Private Sector Innovation Fund APS",
-      "agency": "DOS-NEA",
-      "deadline": "09/30/2027",
+      "id": "364358",
+      "title": "OJJDP FY 2024 &amp; FY 2025 Invited to Apply - Prison Rape Elimination Act (PREA) Reallocation Program",
+      "agency": "USDOJ-OJP-OJJDP",
+      "deadline": "01/15/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364147",
+      "url": "https://www.grants.gov/search-results-detail/364358",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2474,16 +2584,6 @@
       "description": ""
     },
     {
-      "id": "363829",
-      "title": "Air Force Fiscal Year 2027 Young Investigator Program (YIP)",
-      "agency": "DOD-AFOSR",
-      "deadline": "12/11/2026",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363829",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
       "id": "363745",
       "title": "Air Force Basic Research Sciences Conference and Workshop Support",
       "agency": "DOD-AFOSR",
@@ -2514,16 +2614,6 @@
       "description": ""
     },
     {
-      "id": "362731",
-      "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
-      "agency": "HHS-CDC-NCHHSTP",
-      "deadline": "",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/362731",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
       "id": "361822",
       "title": "Home Study and Post-Release Services for Unaccompanied Alien Children&#8203;&#8203;",
       "agency": "HHS-ACF-ORR",
@@ -2544,32 +2634,12 @@
       "description": ""
     },
     {
-      "id": "361369",
-      "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
-      "agency": "HHS-NIH11",
-      "deadline": "10/01/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361369",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
       "id": "364338",
       "title": "Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)",
       "agency": "HHS-NIH11",
       "deadline": "",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364338",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "364337",
-      "title": "Seamless Early-Stage Clinical Drug Development (Phase 1 to 2a) for Novel therapeutic Agents for the Spectrum of Alzheimer's Disease (AD) and AD-related Dementias (ADRD) (UG3/UH3 Clinical Trial Required)",
-      "agency": "HHS-NIH11",
-      "deadline": "",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364337",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2600,6 +2670,16 @@
       "deadline": "11/16/2029",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/360946",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "363222",
+      "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
+      "agency": "HHS-ACF",
+      "deadline": "03/05/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363222",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2694,56 +2774,6 @@
       "description": ""
     },
     {
-      "id": "363782",
-      "title": "Supporting Community Application of Life-Saving Evidence to Prevent Injury and Violence (SCALE)",
-      "agency": "HHS-CDC-NCIPC",
-      "deadline": "",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363782",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "361833",
-      "title": "Development of Candidate Medical Countermeasures (MCMs) and Technologies Against Radiological/Nuclear or Chemical Threats (U01 Clinical Trial Not Allowed)",
-      "agency": "HHS-NIH11",
-      "deadline": "10/09/2028",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361833",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "360393",
-      "title": "Cancer Advancement through Partnerships in Research and Infrastructure (CAPRI) (U54 Clinical Trial Optional)",
-      "agency": "HHS-NIH11",
-      "deadline": "01/25/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/360393",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "360606",
-      "title": "Glioblastoma Therapeutics Network (GTN) (U19 Clinical Trial Required)",
-      "agency": "HHS-NIH11",
-      "deadline": "01/11/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/360606",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "364348",
-      "title": "OJJDP FY 2026 Invited to Apply - Regional Children&rsquo;s Advocacy Centers Program",
-      "agency": "USDOJ-OJP-OJJDP",
-      "deadline": "12/15/2026",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364348",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
       "id": "362101",
       "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
       "agency": "HHS-NIH11",
@@ -2764,12 +2794,12 @@
       "description": ""
     },
     {
-      "id": "363420",
-      "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-      "agency": "HHS-HRSA",
-      "deadline": "12/30/2026",
+      "id": "364359",
+      "title": "Advancing Gold Standard Science Notice of Funding Opportunity",
+      "agency": "HUD",
+      "deadline": "",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363420",
+      "url": "https://www.grants.gov/search-results-detail/364359",
       "source": "Grants.gov",
       "description": ""
     },
