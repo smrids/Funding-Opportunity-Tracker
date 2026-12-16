@@ -1,11 +1,12 @@
 {
-  "last_updated": "2026-12-15T16:13:31Z",
-  "total": 254,
+  "last_updated": "2026-12-16T09:57:18Z",
+  "total": 278,
   "by_source": {
     "AI & Digital Health": 5,
-    "NIH (Global Health)": 60,
+    "NIH (Global Health)": 59,
     "Wellcome Leap": 56,
     "ARPA-H": 53,
+    "PCORI": 25,
     "NSF": 12,
     "Grants.gov": 56,
     "WHO": 2,
@@ -113,6 +114,16 @@
       "description": ""
     },
     {
+      "id": "360645",
+      "title": "Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization (U24 Clinical Trial Not Allowed)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "06/01/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/360645",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
       "id": "364393",
       "title": "Cultural Property Agreement Implementation Grants",
       "agency": "NIH/Fogarty International Center",
@@ -143,22 +154,22 @@
       "description": ""
     },
     {
-      "id": "358941",
-      "title": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/10/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/358941",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
       "id": "358942",
       "title": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA)  Data Analysis Resource (U24 Clinical Trials Optional)",
       "agency": "NIH/Fogarty International Center",
       "deadline": "02/10/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/358942",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "358941",
+      "title": "Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/10/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/358941",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -303,12 +314,12 @@
       "description": ""
     },
     {
-      "id": "363972",
-      "title": "Field Initiated Projects Program (Research)",
+      "id": "364410",
+      "title": "Nuclear Reactor Safety Training and Workforce Development Program",
       "agency": "NIH/Fogarty International Center",
-      "deadline": "02/08/2027",
+      "deadline": "03/31/2027",
       "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363972",
+      "url": "https://www.grants.gov/search-results-detail/364410",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -429,26 +440,6 @@
       "deadline": "06/26/2029",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/361448",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "364343",
-      "title": "Annual Program Statement (APS) for Fiscal Year 2027",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "01/08/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364343",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "364344",
-      "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/03/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364344",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -1753,6 +1744,266 @@
       "description": "UPGRADE What if every hospital could autonomously protect itself and patients from cyber threats? Universal Patching and Remediation for Autonomous Defense Andrew Carney, M.S."
     },
     {
+      "id": "pcori-2cc1947ad8",
+      "title": "Harnessing Digital Health Technologies To Support Patient-Centered Comparative Clinical Effectiveness Research PCORI Funding Announcement -- Cycle 1 2027",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/harnessing-digital-health-technologies-support-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-1ecf1684a1",
+      "title": "Broad Pragmatic Studies PCORI Funding Announcement -- Cycle 1 2027",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-pcori-funding-announcement-cycle-1-2027",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-3a526c8901",
+      "title": "Phased Large Awards for Comparative Effectiveness Research PCORI Funding Announcement -- Cycle 1 2027",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/phased-large-awards-comparative-effectiveness-research-pcori-funding-announcement-cycle-1-2027",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-78060eac6d",
+      "title": "Improving Methods for Conducting Patient-Centered Comparative Clinical Effectiveness Research PCORI Funding Announcement -- Cycle 1 2027",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-e1f8e90d00",
+      "title": "Advancing the Science of Engagement in Research PCORI Funding Announcement -- Cycle 1 2027",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/advancing-science-engagement-research-pcori-funding-announcement-cycle-1-2027",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-86a0ba966f",
+      "title": "Open Competition: Implementation of Findings From PCORI's Research Investments PCORI Funding Announcement -- Cycle 1 2027",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/open-competition-implementation-findings-pcoris-research-investments-pcori-funding-announcement-cycle-1-2027",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-131e70a728",
+      "title": "Limited Competition PCORI Funding Announcement: Implementation Awards -- Cycle 1 2027",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/limited-competition-pcori-funding-announcement-implementation-awards-cycle-1-2027",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-148fc67c91",
+      "title": "Engagement Award: Advancing Engagement and Readiness for Patient-Centered Comparative Clinical Effectiveness Research (CER) -- Spring 2027 Cycle",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/engagement-award-advancing-engagement-and-readiness-patient-centered-comparative-clinical-effectiveness-research-cer-spring-2027-cycle",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-29c1f0f3d4",
+      "title": "Engagement Award: Dissemination Initiative -- Spring 2027 Cycle",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/engagement-award-dissemination-initiative-spring-2027-cycle",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-51a16d8997",
+      "title": "Engagement Award: Convening Support -- Spring 2027 Cycle",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/engagement-award-convening-support-spring-2027-cycle",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-347a3b8199",
+      "title": "Engagement Award: Capacity Building -- Spring 2027 Cycle",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/engagement-award-capacity-building-spring-2027-cycle",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-ceaacfb9cd",
+      "title": "Broad Pragmatic Studies Supplemental Funding Announcement (SFA) to Support Studies within a Study Focused on Developing and Validating Measures to Advance the Science of Engagement in Research -- Cycle 1 2027 (Invitation Only)",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-sfa-support-advancing-soe-cycle-1-2027",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-091892a922",
+      "title": "Broad Pragmatic Studies Supplemental Funding Announcement (SFA) to Support Studies within a Study Focused on Developing and Validating Measures to Advance the Science of Engagement in Research -- Cycle 3 2026 (Invitation Only)",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-supplemental-funding-announcement-sfa-support-studies-within-study-focused-developing-and-validating-measures-advance-science-engagement-research-cycle-3-2026-invitation-only",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-57e483c474",
+      "title": "Engagement Award: Capacity Building -- Fall 2026 Cycle",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/engagement-award-capacity-building-fall-2026-cycle",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-23d81bd0cf",
+      "title": "Engagement Award: Convening Support -- Fall 2026 Cycle",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/engagement-award-convening-support-fall-2026-cycle",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-faa6a464b7",
+      "title": "Engagement Award: Dissemination Initiative -- Fall 2026 Cycle",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/engagement-award-dissemination-initiative-fall-2026-cycle",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-e678f416ac",
+      "title": "Engagement Award: Building Capacity for Small Organizations To Engage in Patient-Centered Comparative Clinical Effectiveness Research (CER) -- Fall 2026 Cycle",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/engagement-award-building-capacity-small-organizations-engage-patient-centered-comparative-clinical-effectiveness-research-cer-fall-2026-cycle",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-6e4e8b666b",
+      "title": "Addressing Health Outcomes for Individuals With Intellectual and Developmental Disabilities (IDD) and/or Rare Diseases (RD) PCORI Funding Announcement -- Cycle 3 2026",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/addressing-health-outcomes-individuals-intellectual-and-developmental-disabilities-idd-andor-rare-diseases-rd-pcori-funding-announcement-cycle-3-2026",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-9ab211dd5a",
+      "title": "Addressing Substance Use PCORI Funding Announcement -- Cycle 3 2026",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/addressing-substance-use-pcori-funding-announcement-cycle-3-2026",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-eb8ed39903",
+      "title": "Broad Pragmatic Studies PCORI Funding Announcement -- Cycle 3 2026",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-pcori-funding-announcement-cycle-3-2026",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-477eeba1a5",
+      "title": "Advancing the Science of Engagement in Research PCORI Funding Announcement -- Cycle 3 2026",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/advancing-science-engagement-research-pcori-funding-announcement-cycle-3-2026",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-2f2247fd8b",
+      "title": "Improving Methods for Conducting Patient-Centered Comparative Clinical Effectiveness Research PCORI Funding Announcement -- Cycle 3 2026",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-3-2026",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-e36dc36322",
+      "title": "Open Competition: Implementation of Findings From PCORI's Research Investments PCORI Funding Announcement  -- Cycle 3 2026",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/open-competition-implementation-findings-pcoris-research-investments-pcori-funding-announcement-cycle-3-2026",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-688ebe3384",
+      "title": "Limited Competition PCORI Funding Announcement: Implementation Awards  -- Cycle 3 2026",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/limited-competition-pcori-funding-announcement-implementation-awards-cycle-3-2026",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "pcori-7b4a62bb5b",
+      "title": "Broad Pragmatic Studies Supplemental Funding Announcement (SFA) to Support Studies within a Study Focused on Developing and Validating Measures to Advance the Science of Engagement in Research -- Cycle 2 2026 (Invitation Only)",
+      "agency": "Patient-Centered Outcomes Research Institute (PCORI)",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-supplemental-funding-announcement-sfa-support-studies-within-study-focused-developing-and-validating-measures-advance-science-engagement-research-cycle-2-2026-invitation-only",
+      "source": "PCORI",
+      "description": ""
+    },
+    {
+      "id": "364411",
+      "title": "Pay-for-Performance Incentive Payments Program Round 2",
+      "agency": "National Science Foundation",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364411",
+      "source": "NSF",
+      "description": ""
+    },
+    {
       "id": "364376",
       "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program",
       "agency": "National Science Foundation",
@@ -1863,52 +2114,12 @@
       "description": ""
     },
     {
-      "id": "363861",
-      "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
-      "agency": "National Science Foundation",
-      "deadline": "02/03/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363861",
-      "source": "NSF",
-      "description": ""
-    },
-    {
-      "id": "364367",
-      "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
-      "agency": "HHS-NIH11",
-      "deadline": "",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364367",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "364371",
-      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)",
-      "agency": "HHS-NIH11",
-      "deadline": "",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364371",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
       "id": "364392",
       "title": "Pediatric Emergency Care Applied Research Network (PECARN)",
       "agency": "HHS-HRSA",
       "deadline": "",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364392",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "361831",
-      "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
-      "agency": "HHS-NIH11",
-      "deadline": "03/08/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361831",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2083,6 +2294,16 @@
       "description": ""
     },
     {
+      "id": "364344",
+      "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+      "agency": "EPA",
+      "deadline": "02/03/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364344",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
       "id": "364291",
       "title": "Addressing Uncertainties in the Evidence for Health Effects of Lower Air Pollution Exposures",
       "agency": "EPA",
@@ -2233,6 +2454,16 @@
       "description": ""
     },
     {
+      "id": "361831",
+      "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
+      "agency": "HHS-NIH11",
+      "deadline": "03/08/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361831",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
       "id": "361451",
       "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
       "agency": "HHS-NIH11",
@@ -2249,16 +2480,6 @@
       "deadline": "02/09/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/362313",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "364351",
-      "title": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants",
-      "agency": "DOI-FWS",
-      "deadline": "03/13/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364351",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2289,6 +2510,16 @@
       "deadline": "01/25/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/361606",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "363861",
+      "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+      "agency": "HHS-NIH11",
+      "deadline": "02/03/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363861",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2399,6 +2630,16 @@
       "deadline": "",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/363808",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "363972",
+      "title": "Field Initiated Projects Program (Research)",
+      "agency": "HHS-ACL",
+      "deadline": "02/08/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363972",
       "source": "Grants.gov",
       "description": ""
     },
