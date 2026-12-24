@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T02:55:28Z",
-  "total": 294,
+  "last_updated": "2026-12-24T02:55:15Z",
+  "total": 295,
   "by_source": {
     "AI & Digital Health": 5,
     "NIH (Global Health)": 66,
@@ -9,7 +9,7 @@
     "PCORI": 25,
     "NSF": 21,
     "Grants.gov": 55,
-    "WHO": 2,
+    "WHO": 3,
     "Gates Foundation (Grand Challenges)": 10
   },
   "opportunities": [
@@ -74,22 +74,22 @@
       "description": ""
     },
     {
-      "id": "363753",
-      "title": "Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "04/05/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363753",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
       "id": "363737",
       "title": "Great Lakes Restoration Initiative: Forest Restoration Grant Program",
       "agency": "NIH/Fogarty International Center",
       "deadline": "04/05/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/363737",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "363753",
+      "title": "Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "04/05/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363753",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -2832,6 +2832,15 @@
       "url": "https://www.grants.gov/search-results-detail/362108",
       "source": "Grants.gov",
       "description": ""
+    },
+    {
+      "id": "03d7b630-c1fb-4e0f-8043-d37a5f0c80db",
+      "title": "Most countries make progress towards universal health coverage, but major challenges remain, WHO\u2013World Bank report finds",
+      "agency": "World Health Organization",
+      "deadline": "",
+      "url": "https://www.who.int/06-12-2025-most-countries-make-progress-towards-universal-health-coverage-but-major-challenges-remain-who-world-bank-report-finds",
+      "source": "WHO",
+      "description": "News release \u2014 2025-12-06"
     },
     {
       "id": "98fe1d267820721fa481352ed9da20ef",
