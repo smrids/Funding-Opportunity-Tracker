@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T02:23:03Z",
+  "last_updated": "2026-12-29T04:24:44Z",
   "total": 295,
   "by_source": {
     "AI & Digital Health": 5,
@@ -7,8 +7,8 @@
     "Wellcome Leap": 57,
     "ARPA-H": 53,
     "PCORI": 25,
-    "NSF": 21,
-    "Grants.gov": 55,
+    "NSF": 23,
+    "Grants.gov": 53,
     "WHO": 3,
     "Gates Foundation (Grand Challenges)": 10
   },
@@ -62,6 +62,26 @@
       "url": "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/",
       "source": "AI & Digital Health",
       "description": "Potentially applicable public health research must be relevant to \" data processing and analytics, operational research and route optimization, statistical methods, graph analytics, graph neural networks, or visual analytics\"; Supported research must incorporate pretrained models from ai.nvidia.com and/or make extensive use of NVIDIA software distributions."
+    },
+    {
+      "id": "364480",
+      "title": "Philippines English Access Scholarship Program: Academic English for University Readiness, 2027-2028",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "02/01/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364480",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364481",
+      "title": "Preventive Medicine Residency (PMR)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364481",
+      "source": "NIH (Global Health)",
+      "description": ""
     },
     {
       "id": "364471",
@@ -234,16 +254,6 @@
       "description": ""
     },
     {
-      "id": "364424",
-      "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "03/01/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364424",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
       "id": "364425",
       "title": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)",
       "agency": "NIH/Fogarty International Center",
@@ -260,6 +270,16 @@
       "deadline": "",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364430",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
+      "id": "364424",
+      "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "03/01/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364424",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -290,26 +310,6 @@
       "deadline": "04/02/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364407",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "362722",
-      "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "09/25/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/362722",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "360642",
-      "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "06/27/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/360642",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -404,6 +404,16 @@
       "description": ""
     },
     {
+      "id": "360642",
+      "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
+      "agency": "NIH/Fogarty International Center",
+      "deadline": "06/27/2029",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/360642",
+      "source": "NIH (Global Health)",
+      "description": ""
+    },
+    {
       "id": "360645",
       "title": "Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization (U24 Clinical Trial Not Allowed)",
       "agency": "NIH/Fogarty International Center",
@@ -490,16 +500,6 @@
       "deadline": "02/08/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/363275",
-      "source": "NIH (Global Health)",
-      "description": ""
-    },
-    {
-      "id": "363160",
-      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
-      "agency": "NIH/Fogarty International Center",
-      "deadline": "02/08/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/363160",
       "source": "NIH (Global Health)",
       "description": ""
     },
@@ -2094,6 +2094,16 @@
       "description": ""
     },
     {
+      "id": "364482",
+      "title": "Aquatic Fauna Response to Ecosystem Restoration in Southwest Florida",
+      "agency": "National Science Foundation",
+      "deadline": "01/28/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364482",
+      "source": "NSF",
+      "description": ""
+    },
+    {
       "id": "364472",
       "title": "Advancing Aging Network Capacity to Recognize and Support Family, Kinship and Tribal Caregivers",
       "agency": "National Science Foundation",
@@ -2110,6 +2120,16 @@
       "deadline": "02/19/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/363242",
+      "source": "NSF",
+      "description": ""
+    },
+    {
+      "id": "362722",
+      "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
+      "agency": "National Science Foundation",
+      "deadline": "09/25/2029",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/362722",
       "source": "NSF",
       "description": ""
     },
@@ -2304,16 +2324,6 @@
       "description": ""
     },
     {
-      "id": "364433",
-      "title": "Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer",
-      "agency": "HHS-FDA",
-      "deadline": "",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364433",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
       "id": "364449",
       "title": "Medication-Assisted Treatment - Prescription Drug and Opioid Addiction",
       "agency": "HHS-SAMHS-SAMHSA",
@@ -2330,26 +2340,6 @@
       "deadline": "",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364451",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "364456",
-      "title": "Preventing Drug Overdoses: Community Prevention and Response",
-      "agency": "HHS-SAMHS-SAMHSA",
-      "deadline": "",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364456",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "364452",
-      "title": "Strategic Prevention Framework - Partnerships for Success for States",
-      "agency": "HHS-SAMHS-SAMHSA",
-      "deadline": "",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/364452",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2470,16 +2460,6 @@
       "deadline": "03/09/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/361816",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "361820",
-      "title": "HIV/AIDS Clinical Trials Network Laboratory Centers (UM1 Clinical Trial Required)",
-      "agency": "HHS-NIH11",
-      "deadline": "03/09/2027",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/361820",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2624,6 +2604,16 @@
       "description": ""
     },
     {
+      "id": "364433",
+      "title": "Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer",
+      "agency": "HHS-FDA",
+      "deadline": "",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/364433",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
       "id": "364377",
       "title": "Preventive Health and Health Services Block Grant - 2027",
       "agency": "HHS-CDC-PHIC",
@@ -2640,6 +2630,16 @@
       "deadline": "",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/364366",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
+      "id": "363160",
+      "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
+      "agency": "HHS-HRSA",
+      "deadline": "02/08/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/363160",
       "source": "Grants.gov",
       "description": ""
     },
@@ -2734,6 +2734,16 @@
       "description": ""
     },
     {
+      "id": "361820",
+      "title": "HIV/AIDS Clinical Trials Network Laboratory Centers (UM1 Clinical Trial Required)",
+      "agency": "HHS-NIH11",
+      "deadline": "03/09/2027",
+      "award_ceiling": "",
+      "url": "https://www.grants.gov/search-results-detail/361820",
+      "source": "Grants.gov",
+      "description": ""
+    },
+    {
       "id": "361821",
       "title": "HIV/AIDS Clinical Trials Network Clinical Trials Units (UM1 Clinical Trial Required)",
       "agency": "HHS-NIH11",
@@ -2820,16 +2830,6 @@
       "deadline": "02/08/2027",
       "award_ceiling": "",
       "url": "https://www.grants.gov/search-results-detail/363971",
-      "source": "Grants.gov",
-      "description": ""
-    },
-    {
-      "id": "362108",
-      "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
-      "agency": "HHS-NIH11",
-      "deadline": "11/09/2029",
-      "award_ceiling": "",
-      "url": "https://www.grants.gov/search-results-detail/362108",
       "source": "Grants.gov",
       "description": ""
     },
